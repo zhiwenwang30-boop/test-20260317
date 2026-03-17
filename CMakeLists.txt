@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(perception_pkg)
+find_package(ament_cmake REQUIRED)
+add_executable(perception_node perception.cpp)
+install(TARGETS perception_node DESTINATION lib/${PROJECT_NAME})
+ament_package()
